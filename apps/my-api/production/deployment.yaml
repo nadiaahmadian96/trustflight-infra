@@ -4,7 +4,7 @@ metadata:
   name: my-api
   namespace: production       # same app name, different namespace
 spec:
-  replicas: 3                 # production runs more replicas
+  replicas: 2                 # production runs more replicas
   selector:
     matchLabels:
       app: my-api
